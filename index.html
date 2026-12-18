@@ -193,13 +193,23 @@
             <div class="card-grid">
 
                 <article class="card">
-                    <h3>SAMQ &ndash; 6-Axis Robotic Arm</h3>
-                    <p class="card-meta">Capstone project &middot; in progress</p>
+                    <h3>SAM-Q &ndash; 6-Axis Robotic Arm</h3>
+                    <p class="card-meta">Capstone project &middot; completed December 2026</p>
                     <ul>
-                        <li>Architecting the control software for a 6-axis robotic arm as part of a 3-person capstone team in C++ and JSON with PlatformIO</li>
-                        <li>Implementing motion routines to enable the arm to grip objects via varying currents from point A to point B</li>
+                        <li>Built a low-cost, mostly 3D-printed 6-axis arm with a 3-person team: printed orbital, cycloidal and geared reducers, closed-loop stepper motors and a rack-and-pinion gripper, for about $1,350 CAD in parts</li>
+                        <li>Took over the software architecture and integration after the mid-term firmware handoff: layered C++ firmware on an ESP32-S3 (PlatformIO) that turns JSON pendant commands into joint moves sent to 7 MKS closed-loop drivers over a 500 kbps CAN bus</li>
+                        <li>Joint classes handle gear ratios, soft limits, homing and encoder feedback, and report joint status back to a Steam Deck teach pendant over a wireless ESP-NOW link</li>
+                        <li>Tested in stages, from single motors to joint limits to homing, and the final demo showed power-up homing, joint-by-joint control of J1&ndash;J5 and a gripper pick-and-place</li>
                     </ul>
-                    <ul class="tags"><li>C++</li><li>JSON</li><li>PlatformIO</li><li>Robotics</li></ul>
+                    <iframe class="card-video portrait" src="https://www.youtube-nocookie.com/embed/COz1dqQO4-o" title="SAM-Q robotic arm final demo video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <div class="card-gallery">
+                        <a href="images/samq/samq-final-arm.jpg" target="_blank" rel="noopener"><img src="images/samq/samq-final-arm.jpg" alt="Finished SAM-Q arm with the Steam Deck teach pendant" loading="lazy"></a>
+                        <a href="images/samq/samq-cad-model.jpg" target="_blank" rel="noopener"><img src="images/samq/samq-cad-model.jpg" alt="CAD model of the arm and gripper" loading="lazy"></a>
+                        <a href="images/samq/samq-build.jpg" target="_blank" rel="noopener"><img src="images/samq/samq-build.jpg" alt="Arm links and base reducer during assembly" loading="lazy"></a>
+                        <a href="images/samq/samq-electronics.jpg" target="_blank" rel="noopener"><img src="images/samq/samq-electronics.jpg" alt="ESP32-S3 controller, CAN wiring and 24 V power supply" loading="lazy"></a>
+                        <a href="images/samq/samq-steam-deck-pendant.jpg" target="_blank" rel="noopener"><img src="images/samq/samq-steam-deck-pendant.jpg" alt="Joint-mode screen of the Steam Deck teach pendant" loading="lazy"></a>
+                    </div>
+                    <ul class="tags"><li>C++</li><li>PlatformIO</li><li>ESP32-S3</li><li>CAN bus</li><li>ESP-NOW</li><li>Robotics</li></ul>
                 </article>
 
                 <article class="card">

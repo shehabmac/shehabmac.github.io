@@ -433,6 +433,24 @@ li::marker { color: var(--gold); }
 .card-video.portrait { aspect-ratio: 4 / 5; max-height: 520px; }
 .card-grid .card:last-child:nth-child(odd) .card-video { max-height: 380px; }
 
+.card-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+}
+.card-gallery a { display: block; }
+.card-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: border-color 0.15s;
+}
+.card-gallery a:hover img, .card-gallery a:focus-visible img { border-color: var(--gold); }
+
 .card-meta {
     margin: 2px 0 6px;
     color: var(--gold);
