@@ -488,6 +488,7 @@ li::marker { color: var(--gold); }
 .card-grid .card-featured ~ .card:last-child:nth-child(odd) { grid-column: auto; }
 .card-grid .card-featured ~ .card:last-child:nth-child(odd) .card-video { max-height: none; }
 .card-grid .card-featured ~ .card:last-child:nth-child(odd) .card-video.portrait { max-height: 520px; }
+.card-grid .card.card-wide { grid-column: 1 / -1; }
 @media (max-width: 860px) {
     .card-featured { grid-template-columns: 1fr; padding: 24px 26px; }
     .card-video.featured-video { width: 100%; max-height: 520px; margin-top: 12px; }
